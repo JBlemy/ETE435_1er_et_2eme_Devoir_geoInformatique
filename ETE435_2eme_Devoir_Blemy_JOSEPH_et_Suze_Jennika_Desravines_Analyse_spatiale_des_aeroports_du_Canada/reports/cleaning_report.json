@@ -1,0 +1,19 @@
+{
+    "total_initial": 417,
+    "total_retire": 65,
+    "total_valide": 352,
+    "taux_conservation": "84.4%",
+    "details_suppression": {
+        "coordonnees_manquantes": 56,
+        "latitude_invalide_50_567": 5,
+        "longitude_invalide_0": 0,
+        "hors_limites_canada": 2,
+        "autres_erreurs": 2
+    },
+    "limites_geographiques": {
+        "latitude_min": 41.0,
+        "latitude_max": 83.5,
+        "longitude_min": -141.0,
+        "longitude_max": -50.0
+    }
+}
